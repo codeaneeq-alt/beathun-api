@@ -1,1 +1,1 @@
-# beathun-api
+# beathub-api
